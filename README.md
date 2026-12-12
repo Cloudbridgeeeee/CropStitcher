@@ -7,10 +7,10 @@ Delivery reconciliation software for crop aggregators. CropStitcher links delive
 Marketing website and interactive product demonstration for CropStitcher.
 
 - Industry: Agriculture, Commodity Procurement, Supplier Operations
-- Founder: Aisha Bello (Founder & CEO)
+- Founder: Hauwa Bello (Founder & CEO)
 - Co-founder: Tunde Bakare (Co-founder & CTO)
 
-- Contact: aisha@cropstitcher.top
+- Contact: hauwa@cropstitcher.top
 - Business model: Monthly subscriptions by delivery volume
 
 ## Stack

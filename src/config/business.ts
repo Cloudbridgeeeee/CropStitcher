@@ -4,7 +4,7 @@ export const business: Business = {
   slug: 'cropstitcher',
   name: 'CropStitcher',
   domain: 'cropstitcher.top',
-  email: 'aisha@cropstitcher.top',
+  email: 'hauwa@cropstitcher.top',
   tagline: 'Connect delivery grades to grower payouts.',
   industries: ['Agriculture', 'Commodity Procurement', 'Supplier Operations'],
   description:
@@ -45,10 +45,10 @@ export const business: Business = {
   },
   founders: [
     {
-      name: 'Aisha Bello',
+      name: 'Hauwa Bello',
       role: 'Founder & CEO',
       location: 'Kaduna',
-      bio: 'Aisha is a commodity procurement manager who has run buying seasons for grain aggregators across northern Nigeria — reconciling handwritten delivery slips, grading sheets and grower lists at collection points. Aisha founded CropStitcher so every payout adjustment can be explained to the grower with the record behind it.',
+      bio: 'Hauwa is a commodity procurement manager who has run buying seasons for grain aggregators across northern Nigeria — reconciling handwritten delivery slips, grading sheets and grower lists at collection points. Hauwa founded CropStitcher so every payout adjustment can be explained to the grower with the record behind it.',
       focus: ['Commodity procurement', 'Grower relationships', 'Product direction'],
       quote: 'A grower should never have to take a deduction on trust. The grading record should be right there.',
     },
@@ -168,7 +168,7 @@ export const business: Business = {
     heading: 'Built by people who have run buying seasons at the weighbridge.',
     paragraphs: [
       'CropStitcher helps crop aggregators connect what was delivered, how it was graded and what each grower is paid. It brings scattered slips and grading notes into one reviewable record per delivery.',
-      'Aisha Bello ran procurement for grain aggregators and spent too many evenings untangling payout queries from paper slips. Tunde Bakare builds the extraction, matching and payout calculation on AWS, so every adjustment can be traced and explained.',
+      'Hauwa Bello ran procurement for grain aggregators and spent too many evenings untangling payout queries from paper slips. Tunde Bakare builds the extraction, matching and payout calculation on AWS, so every adjustment can be traced and explained.',
     ],
     principles: [
       { title: 'Fair and explainable', body: 'Growers deserve to see the evidence behind every deduction.' },
