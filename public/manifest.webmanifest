@@ -4,8 +4,8 @@
   "description": "Delivery reconciliation software for crop aggregators. CropStitcher links delivery slips, grading records and grower registers, matches grower name variations, and applies buyer-approved deduction rules so procurement staff can investigate payout discrepancies with the evidence behind every adjustment.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f4eee1",
-  "theme_color": "#f4eee1",
+  "background_color": "#f5f1e6",
+  "theme_color": "#f5f1e6",
   "icons": [
     {
       "src": "/favicon.svg",
